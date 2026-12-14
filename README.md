@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Raghav Dhital 👋
 
-<!--
-**Draggy001/Draggy001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **BSc (Hons) Computing** student at **The British College** (affiliated with **Leeds Beckett University**), building my foundations in programming, systems, and software development.
 
-Here are some ideas to get you started:
+## What I'm Working On
+* Learning Python and practicing version control with **Git** and **GitHub** in **Fundamentals of Computer Programming (FoCP)**
+* Exploring Linux, operating systems, computer internals along with C program in **Computing Systems (CP)**
+* Building computational thinking, data storage, and ethical computing skills in **Fundamentals of Computer Science (FoCS)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests & Side Quests
+- Guitar & music theory (finding connections across scales, roots, and harmonica voicings)
+- Playing chess, sudoku, and solving Rubik's cubes
+- Never going to stop meditation and calisthenics workouts
+- Exploring the world of computers and burning my curiosity
